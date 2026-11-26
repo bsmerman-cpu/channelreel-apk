@@ -1,8 +1,8 @@
 {
-  "versionCode": 2060,
-  "versionName": "2.2.60",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.60.apk",
-  "sha256": "cde8b01f717b6fa4415dd7f79eaf8566c0b525b1b624d39ffb050a316dc0b39f",
-  "size": 5988494,
-  "notes": "Rebuild TV guide navigation and restore responsive Sports scores"
+  "versionCode": 2061,
+  "versionName": "2.2.61",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.61.apk",
+  "sha256": "7bd9ef7c0f3cdc96c3bc47ca754abcaaed645a2dbad8124bcb11ad2976910602",
+  "size": 5996942,
+  "notes": "Cache browsing data for faster reopening with automatic storage cleanup"
 }
