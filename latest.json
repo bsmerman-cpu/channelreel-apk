@@ -1,8 +1,8 @@
 {
-  "versionCode": 2059,
-  "versionName": "2.2.59",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.59.apk",
-  "sha256": "4c58331e0e46ba9a61b1d9cb16bb3d511ae76ab99b3191d0ff09e1f1ab353751",
-  "size": 5987246,
-  "notes": "Expand soccer coverage while keeping guide and VOD focused on English"
+  "versionCode": 2060,
+  "versionName": "2.2.60",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.60.apk",
+  "sha256": "cde8b01f717b6fa4415dd7f79eaf8566c0b525b1b624d39ffb050a316dc0b39f",
+  "size": 5988494,
+  "notes": "Rebuild TV guide navigation and restore responsive Sports scores"
 }
