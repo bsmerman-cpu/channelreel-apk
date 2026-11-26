@@ -1,8 +1,8 @@
 {
-  "versionCode": 2063,
-  "versionName": "2.2.63",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.63.apk",
-  "sha256": "3eb3791b163b4f9372e6f31f82510134d95c6091a0ba0810fdff54de2d96ffda",
-  "size": 6000670,
-  "notes": "Give TV Home cinematic cards with simple aligned navigation"
+  "versionCode": 2064,
+  "versionName": "2.2.64",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.64.apk",
+  "sha256": "fd408473b1002babfa0a9675d82ea75f7ba8d6d5c0bdfd1bd9d5595c630eaf1d",
+  "size": 6002002,
+  "notes": "Rotate TV-show wallpapers on Live TV and Series Home cards"
 }
