@@ -1,8 +1,8 @@
 {
-  "versionCode": 2062,
-  "versionName": "2.2.62",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.62.apk",
-  "sha256": "5ca3a322cf633e56df47a8e1036098a0d7e134ff700de7cf3e340c8ea9b96186",
-  "size": 5996614,
-  "notes": "Simplify TV Home and make directional navigation predictable"
+  "versionCode": 2063,
+  "versionName": "2.2.63",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.63.apk",
+  "sha256": "3eb3791b163b4f9372e6f31f82510134d95c6091a0ba0810fdff54de2d96ffda",
+  "size": 6000670,
+  "notes": "Give TV Home cinematic cards with simple aligned navigation"
 }
