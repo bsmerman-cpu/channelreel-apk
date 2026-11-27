@@ -1,8 +1,8 @@
 {
-  "versionCode": 2065,
-  "versionName": "2.2.65",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.65.apk",
-  "sha256": "32b9c6fd5517367bfc7a09127f9526884621dbfe04eda618b9d87cd3f1c27c3d",
-  "size": 6003502,
-  "notes": "Reduce Fire Stick startup memory and speed up Live TV scrolling"
+  "versionCode": 2066,
+  "versionName": "2.2.66",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.66.apk",
+  "sha256": "9c6e27ea3d969d9812f75092c4b192db6116384bde8a223c850f7e4057361500",
+  "size": 6005038,
+  "notes": "Speed up Live TV channel changes and reduce guide rendering work"
 }
