@@ -1,8 +1,8 @@
 {
-  "versionCode": 2069,
-  "versionName": "2.2.69",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.69.apk",
-  "sha256": "8e2fc4c62fc841fa7c8869924b0f3fcaba315153959e4fb1629c4749da27d9cc",
-  "size": 6011226,
-  "notes": "Keep Live TV paused and make remote guide navigation smoother"
+  "versionCode": 2070,
+  "versionName": "2.2.70",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.70.apk",
+  "sha256": "d28d728eacfab765283530d4b237635c7a685feaf393e09250bf750c3087509d",
+  "size": 6016214,
+  "notes": "Restore Home remote focus and make app updates easier to recover"
 }
