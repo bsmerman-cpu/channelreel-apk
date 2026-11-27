@@ -1,8 +1,8 @@
 {
-  "versionCode": 2068,
-  "versionName": "2.2.68",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.68.apk",
-  "sha256": "e49b8167d7ff080e5ffe0a40b2de966ea93ec4386c5129da258c79b14d8d2f29",
-  "size": 6010178,
-  "notes": "Recover from blank Live TV startup and explain playback failures"
+  "versionCode": 2069,
+  "versionName": "2.2.69",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.69.apk",
+  "sha256": "8e2fc4c62fc841fa7c8869924b0f3fcaba315153959e4fb1629c4749da27d9cc",
+  "size": 6011226,
+  "notes": "Keep Live TV paused and make remote guide navigation smoother"
 }
