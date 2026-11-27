@@ -1,8 +1,8 @@
 {
-  "versionCode": 2070,
-  "versionName": "2.2.70",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.70.apk",
-  "sha256": "d28d728eacfab765283530d4b237635c7a685feaf393e09250bf750c3087509d",
-  "size": 6016214,
-  "notes": "Restore Home remote focus and make app updates easier to recover"
+  "versionCode": 2071,
+  "versionName": "2.2.71",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.71.apk",
+  "sha256": "244fe3dc288557b988f06c3eccfaa7bc7c079b26e7a4a63fc8b1fc1f82dce120",
+  "size": 6017834,
+  "notes": "Show ready guide information before slower provider lookups finish"
 }
