@@ -1,8 +1,8 @@
 {
-  "versionCode": 2072,
-  "versionName": "2.2.72",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.72.apk",
-  "sha256": "c994fad431e6bf8fbca7c4edad90c79ed8613d1c8ac51df9668670138dc1a2bf",
-  "size": 6019026,
-  "notes": "Explain provider login failures with specific status and network details"
+  "versionCode": 2073,
+  "versionName": "2.2.73",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.73.apk",
+  "sha256": "e3442a2fa944f4143c2db23b2a72f47ebbbbab938a5f0fd14be1a63dd7c10682",
+  "size": 6021862,
+  "notes": "Choose standard or VPN provider addresses automatically for playback"
 }
