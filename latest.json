@@ -1,8 +1,8 @@
 {
-  "versionCode": 2066,
-  "versionName": "2.2.66",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.66.apk",
-  "sha256": "9c6e27ea3d969d9812f75092c4b192db6116384bde8a223c850f7e4057361500",
-  "size": 6005038,
-  "notes": "Speed up Live TV channel changes and reduce guide rendering work"
+  "versionCode": 2067,
+  "versionName": "2.2.67",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.67.apk",
+  "sha256": "e2c64a405eb597334a9d8ef848ac549d330a874a64b58cb043393cf71513dc72",
+  "size": 6007670,
+  "notes": "Keep Live TV refresh smooth and prioritize channel startup"
 }
