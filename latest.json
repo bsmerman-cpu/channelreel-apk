@@ -1,8 +1,8 @@
 {
-  "versionCode": 2075,
-  "versionName": "2.2.75",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.75.apk",
-  "sha256": "5b39a96caa4281da66f84aaa5b1ff9d91a688002216cf35343d9d1794d878e29",
-  "size": 6030518,
-  "notes": "Add an expanding icon sidebar with simpler Fire TV navigation"
+  "versionCode": 2076,
+  "versionName": "2.2.76",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.76.apk",
+  "sha256": "9ce0df6d2cca5cad552b5e149da953f9ad41257f5e05d1e240a5614dca0b0a05",
+  "size": 6036098,
+  "notes": "Give Fire TV Home a personal cinematic feature and resume actions"
 }
