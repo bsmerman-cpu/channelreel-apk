@@ -1,8 +1,8 @@
 {
-  "versionCode": 2074,
-  "versionName": "2.2.74",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.74.apk",
-  "sha256": "48473311fdb5cdd80c3a23076af8890e126697ae49df41bb84d821dc7bcb7f56",
-  "size": 6026694,
-  "notes": "Simplify Fire TV Home, guide navigation and playback controls"
+  "versionCode": 2075,
+  "versionName": "2.2.75",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.75.apk",
+  "sha256": "5b39a96caa4281da66f84aaa5b1ff9d91a688002216cf35343d9d1794d878e29",
+  "size": 6030518,
+  "notes": "Add an expanding icon sidebar with simpler Fire TV navigation"
 }
