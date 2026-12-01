@@ -1,8 +1,8 @@
 {
-  "versionCode": 2078,
-  "versionName": "2.2.78",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.78.apk",
-  "sha256": "1acfde101d6e958ffb8505704de9c35c84a8df8934200933b471b5e9a741698a",
-  "size": 6124634,
-  "notes": "Add synced profiles, playful Kids viewing and faster sports lookup"
+  "versionCode": 2079,
+  "versionName": "2.2.79",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.79.apk",
+  "sha256": "2fef0f42100e24e0374074e5d0f73d7487b7d070e36a4bb1fc090ec06d23fce2",
+  "size": 6137972,
+  "notes": "Channel numbers, programme reminders, clearer player info and richer movie details"
 }
