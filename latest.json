@@ -1,8 +1,8 @@
 {
-  "versionCode": 2080,
-  "versionName": "2.2.80",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.80.apk",
-  "sha256": "ae2f0af0529f67ebe1659d6b52437767237c73a793a69589c44541b8716b5e43",
-  "size": 6139696,
-  "notes": "Faster sports feed lookups and quicker TV Guide loading"
+  "versionCode": 2081,
+  "versionName": "2.2.81",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.81.apk",
+  "sha256": "8266f2a50cf0a56acdb03de709fe2d38223ecbb510caab54f73523650fefde54",
+  "size": 6145884,
+  "notes": "Faster startup with every channel, more English movies and series, more sports channels"
 }
