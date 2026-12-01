@@ -4,15 +4,15 @@ Public download of the Android/Fire TV test APK. This repository contains only t
 
 ## Current build
 
-- Version: **2.2.79** (version code 2079)
-- File: [channelreel-fire-tv-2.2.79.apk](channelreel-fire-tv-2.2.79.apk)
+- Version: **2.2.80** (version code 2080)
+- File: [channelreel-fire-tv-2.2.80.apk](channelreel-fire-tv-2.2.80.apk)
 - Package: `tv.ember.app`
 - Minimum Android API: 25 (Fire OS 6)
-- SHA-256: `2fef0f42100e24e0374074e5d0f73d7487b7d070e36a4bb1fc090ec06d23fce2`
+- SHA-256: `ae2f0af0529f67ebe1659d6b52437767237c73a793a69589c44541b8716b5e43`
 
 The provider address is fixed to `http://channelreeltv.xyz`. Enter your own username and password in Account; neither credential is built into this public APK. This provider uses unencrypted HTTP.
 
-The existing Downloader code **9616773** still points to [channelreel-fire-tv-2.2.25.apk](channelreel-fire-tv-2.2.25.apk). That filename is retained as a stable compatibility download path and always serves the current APK. Use the 2.2.79 link above for a versioned download.
+The existing Downloader code **9616773** still points to [channelreel-fire-tv-2.2.25.apk](channelreel-fire-tv-2.2.25.apk). That filename is retained as a stable compatibility download path and always serves the current APK. Use the 2.2.80 link above for a versioned download.
 
 Download the APK and install it using your device's normal sideloading flow. It updates an existing ChannelReel installation signed with the same test key. You must supply your own provider account in the app.
 
@@ -22,4 +22,4 @@ Builds from 2.2.33 on check [`latest.json`](latest.json) in this repo on launch 
 
 Note: the files named 2.2.41–2.2.48 are stamped 2.2.1–2.2.8 inside (a numbering fault fixed in 2.2.49), so a TV on one of those keeps offering an update until it installs 2.2.49 or later.
 
-This is a test build, distributed outside the Amazon Appstore. Check the file checksum before installing. The APK was built from commit `f1866f1` on the `linked-login-sync` branch, signed with the committed ChannelReel debug key. This build includes cinematic browsing, clean categories and channel artwork, quality-ranked feeds, one-click confirmed sports playback, first-click fullscreen guide playback, and startup and responsiveness fixes for older Firesticks. GitHub's Android build, tests and lint passed. Correct live-game feed playback still needs provider/device verification. This update adds a PIN-free profile picker, a playful Kids interface and same-login cloud sync for separate profile libraries. Sports lookup uses a prepared index with a 4.5-second confirmation deadline; first video timing still depends on the provider. The sync service is deployed and production restore/isolation checks passed; physical Firestick and two-device app testing remain deferred.
+This is a test build, distributed outside the Amazon Appstore. Check the file checksum before installing. The APK was built from commit `2b482b4` on the `linked-login-sync` branch, signed with the committed ChannelReel debug key. This build includes cinematic browsing, clean categories and channel artwork, quality-ranked feeds, one-click confirmed sports playback, first-click fullscreen guide playback, and startup and responsiveness fixes for older Firesticks. GitHub's Android build, tests and lint passed. Correct live-game feed playback still needs provider/device verification. This update adds a PIN-free profile picker, a playful Kids interface and same-login cloud sync for separate profile libraries. Sports lookup uses a prepared index with a 4.5-second confirmation deadline; first video timing still depends on the provider. The sync service is deployed and production restore/isolation checks passed; physical Firestick and two-device app testing remain deferred.
