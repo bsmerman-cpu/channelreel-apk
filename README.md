@@ -4,15 +4,15 @@ Public download of the Android/Fire TV test APK. This repository contains only t
 
 ## Current build
 
-- Version: **2.2.81** (version code 2081)
-- File: [channelreel-fire-tv-2.2.81.apk](channelreel-fire-tv-2.2.81.apk)
+- Version: **2.2.82** (version code 2082)
+- File: [channelreel-fire-tv-2.2.82.apk](channelreel-fire-tv-2.2.82.apk)
 - Package: `tv.ember.app`
 - Minimum Android API: 25 (Fire OS 6)
-- SHA-256: `8266f2a50cf0a56acdb03de709fe2d38223ecbb510caab54f73523650fefde54`
+- SHA-256: `c8e969d11ed5870fba1329ef2b9e8c0a31e969e2c3d155ad8f9ee230635cf721`
 
 The provider address is fixed to `http://channelreeltv.xyz`. Enter your own username and password in Account; neither credential is built into this public APK. This provider uses unencrypted HTTP.
 
-The existing Downloader code **9616773** still points to [channelreel-fire-tv-2.2.25.apk](channelreel-fire-tv-2.2.25.apk). That filename is retained as a stable compatibility download path and always serves the current APK. Use the 2.2.81 link above for a versioned download.
+The existing Downloader code **9616773** still points to [channelreel-fire-tv-2.2.25.apk](channelreel-fire-tv-2.2.25.apk). That filename is retained as a stable compatibility download path and always serves the current APK. Use the 2.2.82 link above for a versioned download.
 
 Download the APK and install it using your device's normal sideloading flow. It updates an existing ChannelReel installation signed with the same test key. You must supply your own provider account in the app.
 
