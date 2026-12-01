@@ -1,8 +1,8 @@
 {
-  "versionCode": 2077,
-  "versionName": "2.2.77",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.77.apk",
-  "sha256": "8a89516ae00970a840ce58020ece87e093cb9c9d5484263d5e1d3f74704aa92c",
-  "size": 6106458,
-  "notes": "Improve one-click sports, cinematic browsing and older Firestick responsiveness"
+  "versionCode": 2078,
+  "versionName": "2.2.78",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.78.apk",
+  "sha256": "1acfde101d6e958ffb8505704de9c35c84a8df8934200933b471b5e9a741698a",
+  "size": 6124634,
+  "notes": "Add synced profiles, playful Kids viewing and faster sports lookup"
 }
