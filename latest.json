@@ -1,8 +1,8 @@
 {
-  "versionCode": 2076,
-  "versionName": "2.2.76",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.76.apk",
-  "sha256": "9ce0df6d2cca5cad552b5e149da953f9ad41257f5e05d1e240a5614dca0b0a05",
-  "size": 6036098,
-  "notes": "Give Fire TV Home a personal cinematic feature and resume actions"
+  "versionCode": 2077,
+  "versionName": "2.2.77",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.77.apk",
+  "sha256": "8a89516ae00970a840ce58020ece87e093cb9c9d5484263d5e1d3f74704aa92c",
+  "size": 6106458,
+  "notes": "Improve one-click sports, cinematic browsing and older Firestick responsiveness"
 }
