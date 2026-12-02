@@ -1,8 +1,8 @@
 {
-  "versionCode": 2083,
-  "versionName": "2.2.83",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.83.apk",
-  "sha256": "bea911cff407c076b15d2ac8ccb3d511a9e212d44bbd769d8c318b11f08fbe6c",
-  "size": 6168957,
-  "notes": "Backup login switching, channel preview while tuning, renewal reminder, tidier names"
+  "versionCode": 2084,
+  "versionName": "2.2.84",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.84.apk",
+  "sha256": "b1b67146425de54f7f95eea9a048ee23a31129166b5e59e7a51fb8ecddc8550e",
+  "size": 6171573,
+  "notes": "Fixes slow channel list loading that restarted the app on Fire TV"
 }
