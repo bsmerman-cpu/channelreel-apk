@@ -1,8 +1,8 @@
 {
-  "versionCode": 2089,
-  "versionName": "2.2.89",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.89.apk",
-  "sha256": "c4de4885d46610f89f430fe5ecf9d6624938e2fcaec6884d6ff97be74adcc23c",
-  "size": 6191233,
-  "notes": "Faster starts and startup; 24/7 by letter; More channels section"
+  "versionCode": 2090,
+  "versionName": "2.2.90",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.90.apk",
+  "sha256": "a8f38c08d23447b76a1f4d2f6dc0cc82c163762d15d568c5648b43dfc28dc722",
+  "size": 6192177,
+  "notes": "Fix Fire TV freezes when opening Live TV"
 }
