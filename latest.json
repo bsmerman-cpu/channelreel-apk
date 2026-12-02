@@ -1,8 +1,8 @@
 {
-  "versionCode": 2082,
-  "versionName": "2.2.82",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.82.apk",
-  "sha256": "c8e969d11ed5870fba1329ef2b9e8c0a31e969e2c3d155ad8f9ee230635cf721",
-  "size": 6164385,
-  "notes": "Full-screen TV Guide, new side menu and Settings, duplicate channels combined"
+  "versionCode": 2083,
+  "versionName": "2.2.83",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.83.apk",
+  "sha256": "bea911cff407c076b15d2ac8ccb3d511a9e212d44bbd769d8c318b11f08fbe6c",
+  "size": 6168957,
+  "notes": "Backup login switching, channel preview while tuning, renewal reminder, tidier names"
 }
