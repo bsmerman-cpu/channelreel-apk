@@ -8,7 +8,7 @@ Public download of the Android/Fire TV test APK. This repository contains only t
 - File: [channelreel-fire-tv-2.2.91.apk](channelreel-fire-tv-2.2.91.apk)
 - Package: `tv.ember.app`
 - Minimum Android API: 25 (Fire OS 6)
-- SHA-256: `43bac8b308acacae45e912a11c0181e42e1754cb828a187f7ae0e89c83f8368e`
+- SHA-256: `33084401e82b6e434ce091112c417373759072197ab43499d3534773ce96593c`
 
 The provider address is fixed to `http://channelreeltv.xyz`. Enter your own username and password in Account; neither credential is built into this public APK. This provider uses unencrypted HTTP.
 
