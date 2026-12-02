@@ -1,8 +1,8 @@
 {
-  "versionCode": 2088,
-  "versionName": "2.2.88",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.88.apk",
-  "sha256": "99644a6c3874b655a46d18ca9c31827eb85b093dc98acc3002e87d9d2aa42d55",
-  "size": 6182941,
-  "notes": "Play the 4K copy first; major networks stay visible; team channels stream their games"
+  "versionCode": 2089,
+  "versionName": "2.2.89",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.89.apk",
+  "sha256": "c4de4885d46610f89f430fe5ecf9d6624938e2fcaec6884d6ff97be74adcc23c",
+  "size": 6191233,
+  "notes": "Faster starts and startup; 24/7 by letter; More channels section"
 }
