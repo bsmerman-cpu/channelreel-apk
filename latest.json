@@ -1,8 +1,8 @@
 {
-  "versionCode": 2086,
-  "versionName": "2.2.86",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.86.apk",
-  "sha256": "43bac8b308acacae45e912a11c0181e42e1754cb828a187f7ae0e89c83f8368e",
-  "size": 6177689,
-  "notes": "Sports opens sports channels, new Games & Teams, HD/UHD labels, one USA group, conference networks in Sports"
+  "versionCode": 2087,
+  "versionName": "2.2.87",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.87.apk",
+  "sha256": "bd7c019591ae7001e4faa706ee2226741cc43060cbad85c8676446edc76b935c",
+  "size": 6178845,
+  "notes": "Show 24/7 channels without guide data, listed by their own name"
 }
