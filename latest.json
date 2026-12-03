@@ -1,8 +1,8 @@
 {
-  "versionCode": 2091,
-  "versionName": "2.2.91",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.91.apk",
-  "sha256": "33084401e82b6e434ce091112c417373759072197ab43499d3534773ce96593c",
-  "size": 6193917,
-  "notes": "Faster Fire TV start: channels load in about 2 seconds"
+  "versionCode": 2092,
+  "versionName": "2.2.92",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.92.apk",
+  "sha256": "4fcd9db294a9c56eaad7b7a340c13f0277177a25db6fa7d0f073bdc5200434ff",
+  "size": 6236376,
+  "notes": "New ChannelReel logo on the Fire TV home screen"
 }
