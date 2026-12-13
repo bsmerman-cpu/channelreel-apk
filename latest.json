@@ -1,8 +1,8 @@
 {
-  "versionCode": 2095,
-  "versionName": "2.2.95",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.95.apk",
-  "sha256": "1ab629e2d72200d367fb21fb89c43f31bf6842d5b6409060466c6d4613a857be",
-  "size": 6241244,
-  "notes": "Get the new 4K UHD guide, refreshed Home, better sports and clearer remote focus"
+  "versionCode": 2096,
+  "versionName": "2.2.96",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.96.apk",
+  "sha256": "e179441dd54739d9685339eaed149ff632d8851696fd0bec383d85be4cf9a01e",
+  "size": 6247164,
+  "notes": "Load saved channels faster, browse games by league and skip 24/7 guide downloads"
 }
