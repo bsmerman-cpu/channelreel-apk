@@ -1,8 +1,8 @@
 {
-  "versionCode": 2098,
-  "versionName": "2.2.98",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.98.apk",
-  "sha256": "4e0bf8c708b2f041128d13c0d65f562eff8ebd50a32e98e4219ae02182e30505",
-  "size": 6256744,
-  "notes": "Browse sports by league, hide scores and start live games faster"
+  "versionCode": 2099,
+  "versionName": "2.2.99",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.99.apk",
+  "sha256": "ea6cb7418aaef0d384a810a43c612e36ff4ac314aefdf81f454d4e9a0a9f52d4",
+  "size": 6259608,
+  "notes": "Switch away from black live feeds and keep sports backups on the same game"
 }
