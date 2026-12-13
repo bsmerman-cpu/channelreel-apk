@@ -1,8 +1,8 @@
 {
-  "versionCode": 2097,
-  "versionName": "2.2.97",
-  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.97.apk",
-  "sha256": "ef1fc883c61f7f64c145fbc1dab3f177923e838d20e4d20e297161b339c7b195",
-  "size": 6248008,
-  "notes": "Open Live TV on live 4K channels and find continuous shows in 24/7 UHD"
+  "versionCode": 2098,
+  "versionName": "2.2.98",
+  "apkUrl": "https://raw.githubusercontent.com/bsmerman-cpu/channelreel-apk/main/channelreel-fire-tv-2.2.98.apk",
+  "sha256": "4e0bf8c708b2f041128d13c0d65f562eff8ebd50a32e98e4219ae02182e30505",
+  "size": 6256744,
+  "notes": "Browse sports by league, hide scores and start live games faster"
 }
